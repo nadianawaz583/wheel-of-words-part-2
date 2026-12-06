@@ -1,0 +1,6 @@
+{
+  "name": "Wheel of Words",
+  "description": "Connect. Create. Share. Express. An all-in-one social networking platform combining feeds, 24h stories, vertical shorts, creative studio, real-time messaging, voice/video calls, and live streaming.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
